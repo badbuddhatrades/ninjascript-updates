@@ -1,10 +1,20 @@
 {
   "product": "BadBuddha Discipline Master",
-  "version": "2.1.2.0",
-  "releaseDate": "2026-07-21",
+  "version": "2.2.0.1",
+  "releaseDate": "2026-12-10",
   "type": "addon",
   "tier": "pro",
   "minNinjaTraderVersion": "8.0.0.0",
   "ntMinBuild": "8.0.0.0",
-  "downloadUrl": "https://badbuddhacdn.com/download/DisciplineMaster-Pro/2.1.2.0?source=update"
+  "downloadUrl": "https://badbuddhacdn.com/download/DisciplineMaster-Pro/2.2.0.1?source=update",
+  "published": "2026-12-10",
+  "notes": "Daily reset and locks now follow your trading-hours template, plus contract counting, drawdown and order-blocking fixes.",
+  "changelog": [
+    "The daily reset now runs at the end of your profile's trading day, 5 PM ET for CME futures, and each profile can pick its own NinjaTrader trading-hours template.",
+    "Micro futures can count as 1/10 of a contract toward Max Allowed Contracts, and the daily trade limit and loss streak now count completed trades correctly.",
+    "Daily Drawdown now measures from the day's best P&L, including open trades.",
+    "On real accounts, rule locks hold until the daily reset and a Weekly Loss Limit lock holds until the end of the trading week.",
+    "Manual Lock now warns that it closes positions and cancels working orders, and Single Trade Profit Target shows an alert instead of locking.",
+    "Order blocking starts within a second of an account connecting, stops and targets no longer block each other, and a new built-in Standard profile is included."
+  ]
 }
