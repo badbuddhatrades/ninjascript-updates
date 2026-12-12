@@ -1,20 +1,19 @@
 {
   "product": "BadBuddha Trade Disciple",
-  "version": "4.1.4.0",
-  "releaseDate": "2026-11-23",
+  "version": "4.2.0.0",
+  "releaseDate": "2026-12-11",
   "type": "addon",
   "tier": "pro",
   "minNinjaTraderVersion": "8.0.0.0",
   "ntMinBuild": "8.0.0.0",
-  "downloadUrl": "https://badbuddhacdn.com/download/TradeDisciple-Pro/4.1.4.0?source=update",
-  "published": "2026-11-23",
-  "notes": "Copying now resumes on its own after the master reconnects, and Flatten All and Cancel All reach every account still being copied. If you installed 4.1.3.0, remove BBTC_AddOn_Lite under Tools > Remove NinjaScript Assembly and restart NinjaTrader.",
+  "downloadUrl": "https://badbuddhacdn.com/download/TradeDisciple-Pro/4.2.0.0?source=update",
+  "published": "2026-12-11",
+  "notes": "Disciples now follow a master reversal that fills in pieces, Cancel All also cancels the master's unfilled orders, and copying keeps working across Disable and Enable.",
   "changelog": [
-    "After the master account reconnects, copying resumes on its own. Some reconnects used to block every copy until you disabled and re-enabled the copier.",
-    "A master order skipped because the master is disconnected now shows a warning row and an alert instead of only a log line.",
-    "Flatten All and Cancel All now include accounts you unchecked while copying, and the master the copier was still following.",
-    "Changing the master or disciple accounts while copying now warns you that the change takes effect after Disable and Enable.",
-    "With cross-order on, closing a master position on an instrument that was not converted now flattens the disciples on that instrument.",
-    "If you installed 4.1.3.0, NinjaTrader may show two copies. Remove BBTC_AddOn_Lite under Tools > Remove NinjaScript Assembly, keep TradeDisciplePro, and restart NinjaTrader."
+    "When the master reverses with an order that fills in pieces, disciples now reverse with it instead of staying on the old side. If a disciple has no copy of that order, it is closed and you get an alert.",
+    "Cancel All now also cancels the master's unfilled orders. Open positions are left in place.",
+    "After Disable and Enable, canceling or moving a master order also cancels or moves its disciple copies.",
+    "You now get an alert when a disciple's position no longer matches the master, for example when a disciple copy filled but the master order was canceled.",
+    "Open Orders shows prices in the instrument's format and remaining quantities. Mask Account Names now also hides account names in the activity log and the confirmations."
   ]
 }
